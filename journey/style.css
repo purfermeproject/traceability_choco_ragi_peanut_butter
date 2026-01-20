@@ -5513,4 +5513,16 @@ h1 {
   color: #000;
   text-decoration: none;
   cursor: pointer;
+
+}
+
+.batch-badge {
+  margin-top: 8px;
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 14px;
+  background: #f3ecff;
+  color: #5b2dab;
+  font-size: 14px;
+  font-weight: 600;
 }
