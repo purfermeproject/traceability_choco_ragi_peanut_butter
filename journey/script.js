@@ -429,18 +429,3 @@ document.addEventListener('click', function (event) {
     }
 }); 
 
-
-document.addEventListener("DOMContentLoaded", () => {
-  const params = new URLSearchParams(window.location.search);
-  const batchId = params.get("batch");
-
-  const batchEl = document.getElementById("batch-id");
-
-  if (batchEl) {
-    if (batchId) {
-      batchEl.textContent = batchId;
-    } else {
-      batchEl.textContent = "Scan QR on pack";
-    }
-  }
-});
